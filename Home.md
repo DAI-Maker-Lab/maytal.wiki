@@ -20,6 +20,8 @@ You will need to open up the enclosure to install the SIM and plug in the batter
 * Replace the PCB and re-screw it to the enclosure.
 * Replace the antenna connector and replace the washers, nut, and antenna.
 
+Note that there is a rainbow-colored six-wire cable inside the enclosure, one end of which is not connected to anything. This is intentional; it is an FTDI programming cable (black == GND and red == DTR) connected to the Arduino so that any future firmware revisions can be made without having to unscrew the board again. Make sure the disconnected end is on the front-facing side of the board when you re-secure the PCB so you can get at it later.
+
 ## Installing the unit
 
 * When you are ready to install, plug the battery into the jack labeled BATT as shown.
